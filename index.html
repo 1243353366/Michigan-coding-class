@@ -60,11 +60,25 @@
       text-decoration: none;
     }
 
-    .featured-video { display: inline-block; max-width: 420px; margin-top: 12px; color: white; text-decoration: none; }
-    .featured-video img { display: block; width: 100%; height: auto; border: 3px solid var(--gold); border-radius: 12px; }
+    .featured-video {
+      display: inline-block;
+      max-width: 420px;
+      margin-top: 12px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .featured-video svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 3px solid var(--gold);
+      border-radius: 12px;
+    }
+
     .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
     figure { margin: 0; }
-    figure img { display: block; width: 100%; height: auto; border: 2px solid #ffffff55; border-radius: 12px; }
+    figure svg { display: block; width: 100%; height: auto; border: 2px solid #ffffff55; border-radius: 12px; }
     figcaption { margin-top: 8px; }
     .hero-list li { margin: 8px 0; }
     .sticker { color: var(--pink); font-weight: 800; }
@@ -83,7 +97,27 @@
       <a class="pill" href="doomsday.html">Doomsday theory</a>
     </nav>
     <a class="featured-video" href="https://www.youtube.com/watch?v=hvL1339luv0" target="_blank" rel="noopener noreferrer" aria-label="Watch Never Gonna Meow You Up by Rapid Liquid on YouTube">
-      <img src="https://img.youtube.com/vi/hvL1339luv0/hqdefault.jpg" alt="Cat video thumbnail for Never Gonna Meow You Up by Rapid Liquid">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="cat-title cat-desc">
+        <title id="cat-title">Never Gonna Meow You Up cat video</title>
+        <desc id="cat-desc">A playful orange cat wearing a tiny superhero cape, with a play button and the words Click to watch.</desc>
+        <defs>
+          <linearGradient id="cat-bg" x2="0" y2="1"><stop stop-color="#493070"/><stop offset="1" stop-color="#17142b"/></linearGradient>
+          <linearGradient id="cat-fur" x2="0" y2="1"><stop stop-color="#ffd477"/><stop offset="1" stop-color="#e98332"/></linearGradient>
+        </defs>
+        <rect width="640" height="360" rx="18" fill="url(#cat-bg)"/>
+        <circle cx="320" cy="163" r="120" fill="#ffffff12"/>
+        <path d="M223 207 190 270 283 248 320 284 357 248 450 270 417 207Z" fill="#df3155" stroke="#ffd447" stroke-width="8"/>
+        <path d="M251 148 228 75 293 112Q320 102 347 112L412 75 389 148Q408 174 400 211 389 260 320 266 251 260 240 211 232 174 251 148Z" fill="url(#cat-fur)" stroke="#ffe2a8" stroke-width="5"/>
+        <path d="m246 145-18-54 48 30M394 145l18-54-48 30" fill="#e98332" stroke="#ffe2a8" stroke-width="5"/>
+        <ellipse cx="288" cy="177" rx="10" ry="15" fill="#27213b"/>
+        <ellipse cx="352" cy="177" rx="10" ry="15" fill="#27213b"/>
+        <path d="m312 197 8 7 8-7-8-6Z" fill="#d94c65"/>
+        <path d="M320 203q-14 17-28 2m28-2q14 17 28 2" fill="none" stroke="#704323" stroke-width="5" stroke-linecap="round"/>
+        <path d="M272 202 220 193m53 19-52 8m147-18 52-9m-53 19 52 8" stroke="#fff4d7" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="320" cy="183" r="36" fill="#ffffff" opacity=".88"/>
+        <path d="m311 163 30 20-30 20Z" fill="#d92e51"/>
+        <text x="320" y="326" text-anchor="middle" fill="#fff8e7" font-family="system-ui,sans-serif" font-size="25" font-weight="700">CLICK TO WATCH • RAPID LIQUID</text>
+      </svg>
       <span>Click the cat to watch “Never Gonna Meow You Up” by Rapid Liquid</span>
     </a>
   </header>
@@ -102,15 +136,36 @@
       <h2>Comic-inspired artwork</h2>
       <div class="gallery">
         <figure>
-          <img src="images/marvel.svg" alt="A gold star emblem on a red background labeled Marvel">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="marvel-title marvel-desc">
+            <title id="marvel-title">Marvel-inspired star emblem</title>
+            <desc id="marvel-desc">A gold star on a vivid red background with the word Marvel.</desc>
+            <rect width="640" height="360" rx="18" fill="#c62828"/>
+            <circle cx="320" cy="150" r="88" fill="#ffcf44"/>
+            <path d="m320 72 22 58h62l-50 37 19 61-53-37-53 37 19-61-50-37h62Z" fill="#c62828"/>
+            <text x="320" y="310" text-anchor="middle" font-family="system-ui,sans-serif" font-size="48" font-weight="800" fill="#fff">MARVEL</text>
+          </svg>
           <figcaption>Marvel-inspired star emblem</figcaption>
         </figure>
         <figure>
-          <img src="images/dc.svg" alt="A dark bat-shaped emblem inside a gold oval on a blue background labeled DC Comics">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="dc-title dc-desc">
+            <title id="dc-title">DC-inspired bat emblem</title>
+            <desc id="dc-desc">A dark bat-shaped emblem inside a gold oval on a blue background labeled DC Comics.</desc>
+            <rect width="640" height="360" rx="18" fill="#182554"/>
+            <ellipse cx="320" cy="155" rx="125" ry="96" fill="#ffcf44"/>
+            <path d="M215 158q37-57 75-7l30-25 30 25q38-50 75 7l-34 51-42-17-29 31-29-31-42 17Z" fill="#182554"/>
+            <text x="320" y="310" text-anchor="middle" font-family="system-ui,sans-serif" font-size="45" font-weight="800" fill="#fff">DC COMICS</text>
+          </svg>
           <figcaption>DC-inspired bat emblem</figcaption>
         </figure>
         <figure>
-          <img src="images/lightning.svg" alt="A gold lightning bolt inside a white circle on a purple comic-style background">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="lightning-title lightning-desc">
+            <title id="lightning-title">Comic-style lightning bolt</title>
+            <desc id="lightning-desc">A bright gold lightning bolt inside a white circle on a purple background.</desc>
+            <rect width="640" height="360" rx="18" fill="#4b2678"/>
+            <circle cx="320" cy="170" r="126" fill="none" stroke="#fff" stroke-width="9"/>
+            <path d="m355 35-135 155h80l-30 130 160-175h-85Z" fill="#ffcf44"/>
+            <text x="320" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="800" fill="#fff">SUPERHERO ADVENTURE</text>
+          </svg>
           <figcaption>Lightning-fast comic adventures</figcaption>
         </figure>
       </div>
