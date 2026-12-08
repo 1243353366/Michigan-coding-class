@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marvel vs. DC: Comic Book Heroes</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 24px;
+      background: #101725;
+      color: #f5f7fb;
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+    }
+
+    header, footer {
+      padding: 24px;
+      text-align: center;
+      background: #202c41;
+      border-radius: 12px;
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #ffcf44;
+    }
+
+    h2 {
+      color: #9bd6ff;
+    }
+
+    section {
+      margin: 24px 0;
+      padding: 24px;
+      background: #202c41;
+      border-radius: 12px;
+    }
+
+    a {
+      color: #9bd6ff;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    figure {
+      margin: 0;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 2px solid #71819d;
+      border-radius: 8px;
+    }
+
+    figcaption {
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Marvel vs. DC: Comic Book Heroes</h1>
+    <p>Two legendary comic universes. So many heroes. Who’s your favorite?</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Meet the universes</h2>
+      <p>
+        Marvel and DC Comics have entertained readers with superheroes, supervillains,
+        and unforgettable adventures. Explore the
+        <a href="https://www.marvel.com/">official Marvel website</a>
+        and the <a href="https://www.dc.com/">official DC website</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Comic-inspired artwork</h2>
+      <div class="gallery">
+        <figure>
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23c62828'/%3E%3Ccircle cx='320' cy='150' r='82' fill='%23ffcf44'/%3E%3Cpath d='M320 75 L340 130 L398 130 L352 166 L370 225 L320 190 L270 225 L288 166 L242 130 L300 130 Z' fill='%23c62828'/%3E%3Ctext x='320' y='310' text-anchor='middle' font-family='sans-serif' font-size='42' font-weight='bold' fill='white'%3EMARVEL%3C/text%3E%3C/svg%3E"
+            alt="A gold star emblem on a red background labeled Marvel">
+          <figcaption>Marvel-inspired star emblem</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23182554'/%3E%3Cellipse cx='320' cy='155' rx='120' ry='92' fill='%23ffcf44'/%3E%3Cpath d='M220 155 Q255 105 290 150 L320 128 L350 150 Q385 105 420 155 L390 205 L350 188 L320 220 L290 188 L250 205 Z' fill='%23182554'/%3E%3Ctext x='320' y='310' text-anchor='middle' font-family='sans-serif' font-size='42' font-weight='bold' fill='white'%3EDC%20COMICS%3C/text%3E%3C/svg%3E"
+            alt="A dark bat-shaped emblem inside a gold oval on a blue background labeled DC Comics">
+          <figcaption>DC-inspired bat emblem</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%234b2678'/%3E%3Cpath d='M355 35 L220 190 L300 190 L270 320 L430 145 L345 145 Z' fill='%23ffcf44'/%3E%3Ccircle cx='320' cy='170' r='125' fill='none' stroke='white' stroke-width='8'/%3E%3Ctext x='320' y='345' text-anchor='middle' font-family='sans-serif' font-size='26' font-weight='bold' fill='white'%3ESUPERHERO%20ADVENTURE%3C/text%3E%3C/svg%3E"
+            alt="A gold lightning bolt inside a white circle on a purple comic-style background">
+          <figcaption>A comic-style lightning bolt</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Popular heroes</h2>
+      <ul>
+        <li>Spider-Man — a Marvel hero known for agility and responsibility.</li>
+        <li>Wonder Woman — a DC hero known for courage and compassion.</li>
+        <li>Batman — a DC hero who uses detective skills and technology.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Bonus link</h2>
+      <p>
+        <a href="https://www.youtube.com/results?search_query=Never+Gonna+Meow+You+Up">
+          Find “Never Gonna Meow You Up” on YouTube
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made for comic book fans. Which universe do you like best?</p>
+  </footer>
+</body>
+</html>
