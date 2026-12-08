@@ -46,6 +46,28 @@
       color: #9bd6ff;
     }
 
+    .featured-video {
+      display: inline-block;
+      max-width: 420px;
+      margin-top: 12px;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .featured-video img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 3px solid #ffcf44;
+      border-radius: 10px;
+    }
+
+    .featured-video:hover img,
+    .featured-video:focus img {
+      outline: 3px solid #9bd6ff;
+      outline-offset: 3px;
+    }
+
     .gallery {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -73,6 +95,10 @@
   <header>
     <h1>Marvel vs. DC: Comic Book Heroes</h1>
     <p>Two legendary comic universes. So many heroes. Who’s your favorite?</p>
+    <a class="featured-video" href="https://www.youtube.com/watch?v=hvL1339luv0" target="_blank" rel="noopener noreferrer" aria-label="Watch Never Gonna Meow You Up by Rapid Liquid on YouTube">
+      <img src="https://img.youtube.com/vi/hvL1339luv0/hqdefault.jpg" alt="Cat video thumbnail for Never Gonna Meow You Up by Rapid Liquid">
+      <span>Watch “Never Gonna Meow You Up” by Rapid Liquid on YouTube</span>
+    </a>
   </header>
 
   <main>
@@ -118,8 +144,8 @@
     <section>
       <h2>Bonus link</h2>
       <p>
-        <a href="https://www.youtube.com/results?search_query=Never+Gonna+Meow+You+Up">
-          Find “Never Gonna Meow You Up” on YouTube
+        <a href="https://www.youtube.com/watch?v=hvL1339luv0" target="_blank" rel="noopener noreferrer">
+          Watch “Never Gonna Meow You Up” by Rapid Liquid on YouTube
         </a>
       </p>
     </section>
